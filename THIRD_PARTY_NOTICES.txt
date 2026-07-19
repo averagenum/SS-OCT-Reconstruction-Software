@@ -1,0 +1,93 @@
+SS-OCT Reconstruction Software — Third-Party Notices Draft
+
+This file is a release-preparation draft. It records components observed in the
+verified build environment or current onedir output. Before publishing a ZIP, the
+final packaged files and every license text must be reconciled against that exact
+ZIP. The component licenses below apply only to their respective components and do
+not make SS-OCT Reconstruction Software open source.
+
+Verified build/runtime baseline
+===============================
+
+Python 3.10.2
+  Official project: Python
+  License: Python Software Foundation License Version 2 (final verification pending)
+  Release-package license location: to be verified in the final ZIP
+  Status: version recorded from the verified build baseline; license material pending
+
+PySide6 6.11.1, PySide6 Essentials 6.11.1, PySide6 Addons 6.11.1,
+and Shiboken6 6.11.1
+  Official project: Qt for Python
+  Package metadata expression: LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+  Release-package license location: to be verified in the final ZIP
+  Status: versions and metadata expression verified in the build environment;
+          the license option relied upon and corresponding notices must be reviewed
+
+Qt 6.11.1
+  Official project: Qt
+  License: available under commercial and open-source license terms; the terms
+           applicable to this binary distribution must be confirmed before release
+  Release-package license location: to be verified in the final ZIP
+  Status: runtime version corresponds to the PySide6 build; legal review pending
+
+PyQtGraph 0.14.0
+  Official project: PyQtGraph
+  License: MIT
+  Release-package license location: to be verified in the final ZIP
+  Status: version and license identifier verified from package metadata
+
+NumPy 2.2.6
+  Official project: NumPy
+  License: BSD-3-Clause (exact bundled text controls)
+  Release-package license location: _internal/numpy-2.2.6.dist-info/LICENSE.txt
+  Status: version and presence of license text verified in current onedir output
+
+SciPy 1.15.3
+  Official project: SciPy
+  License: BSD-3-Clause and notices for bundled components (exact texts control)
+  Release-package license location: to be verified in the final ZIP
+  Status: version verified; final bundled notices pending
+
+tifffile 2025.5.10
+  Official project: tifffile
+  License: BSD-3-Clause
+  Release-package license location: to be verified in the final ZIP
+  Status: version and license identifier verified from package metadata
+
+Additional components observed in the current onedir output
+============================================================
+
+The following components were observed in the current build output and must be
+included in the final dependency/license audit if they remain in the release ZIP:
+
+- Matplotlib 3.10.7 — Matplotlib License; exact text/location pending verification
+- contourpy 1.3.2 — BSD-3-Clause; exact text/location pending verification
+- python-dateutil 2.8.2 — dual licensed; selected terms/text pending verification
+- kiwisolver 1.4.9 — BSD-family license; exact identifier/text pending verification
+- Pillow 12.0.0 — HPND-style Pillow license; exact identifier/text pending verification
+- PyYAML 6.0 — MIT; exact text/location pending verification
+- font and colormap assets shipped by dependencies — individual notices must be kept;
+  current output includes DejaVu/STIX font notices and a PyQtGraph CET colormap notice
+
+Build tool (not necessarily distributed)
+========================================
+
+PyInstaller 6.21.0
+  Official project: PyInstaller
+  License: GPL-2.0-or-later with the PyInstaller exception
+  Release-package license location: not applicable if the tool is not shipped
+  Status: version and metadata verified; this is a build tool and must be kept
+          separate from runtime components actually included in the final ZIP
+
+Release-blocking verification
+=============================
+
+Before creating a public Release:
+
+1. Inventory the exact final onedir ZIP rather than relying only on this draft.
+2. Copy all required upstream license and notice texts into a clearly named license
+   directory inside the ZIP.
+3. Confirm Qt/PySide6 distribution obligations and the license option relied upon.
+4. Confirm whether every additional component listed above is still present.
+5. Record exact license-file paths here and remove all "pending" statements that can
+   be resolved from the final artifact.

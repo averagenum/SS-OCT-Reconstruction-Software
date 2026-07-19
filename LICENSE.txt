@@ -1,0 +1,62 @@
+SS-OCT Reconstruction Software
+Proprietary Binary Software License
+
+This is a proprietary binary software license, not an open-source license.
+
+Copyright © 2026 averagenum. All rights reserved.
+
+1. Grant of permission
+
+The author permits users to download and run an unmodified binary copy officially
+released by the author for personal use, teaching, and non-commercial research.
+
+Users may share links to the official repository or an official GitHub Release page.
+No right to source code is granted.
+
+2. Restrictions
+
+Without prior written permission from the author, users may not:
+
+- modify the software or create derivative versions;
+- reverse engineer, decompile, or disassemble the software, except only to the
+  limited extent that such a restriction is prohibited by applicable law;
+- repackage the software or distribute modified or incomplete copies;
+- remove or alter author, version, copyright, license, or attribution information;
+- represent any copy as an official release;
+- sell, commercially exploit, charge for, or otherwise distribute the software
+  for a fee;
+- use the software for commercial purposes or secondary development.
+
+Commercial use, modification, redistribution, repackaging, or secondary development
+requires prior written permission from the author.
+
+3. Validation and permitted purpose
+
+Users are solely responsible for independently validating all input parameters,
+calibration values, processing choices, and outputs against their own experimental
+systems and known references.
+
+The software is not intended for medical diagnosis, clinical decision-making, or
+other safety-critical purposes.
+
+4. Disclaimer of warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, ACCURACY, NON-INFRINGEMENT, OR UNINTERRUPTED OPERATION.
+
+5. Limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE AUTHOR SHALL NOT BE LIABLE FOR
+ANY CLAIM, DAMAGES, DATA LOSS, EXPERIMENTAL LOSS, OR OTHER LIABILITY ARISING FROM OR
+RELATED TO THE SOFTWARE OR ITS USE.
+
+6. Third-party components
+
+Third-party components included with an official binary release remain subject to
+their own licenses and notices. See THIRD_PARTY_NOTICES.txt and the license materials
+included in the corresponding release package.
+
+7. Contact
+
+Contact the author through GitHub Issues.

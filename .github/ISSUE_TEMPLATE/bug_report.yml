@@ -1,0 +1,110 @@
+name: Bug 报告
+description: 报告可复现的软件问题（请勿上传敏感数据）
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请只提供定位问题所需的最少信息。
+
+        **不要上传未公开实验数据、隐私数据、大型原始 OCT 数据、带私人路径的完整日志、token、密码或密钥。**
+
+  - type: input
+    id: software_version
+    attributes:
+      label: 软件版本
+      description: 可从“帮助 → 关于”查看。
+      placeholder: 例如 1.0.0-rc1
+    validations:
+      required: true
+
+  - type: input
+    id: windows_version
+    attributes:
+      label: Windows 版本
+      placeholder: 例如 Windows 11 23H2 64 位
+    validations:
+      required: true
+
+  - type: input
+    id: zip_filename
+    attributes:
+      label: 下载的 ZIP 文件名
+      description: 只填写文件名，不要填写本机路径。
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 问题类别
+      options:
+        - 启动或解压
+        - 数据载入
+        - 参数设置
+        - 重建或取消
+        - XY/XZ/YZ 或 A-scan 显示
+        - 保存、加载或导出
+        - 日志或错误提示
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 操作步骤
+      description: 使用非敏感描述列出最小可复现步骤。
+      placeholder: |
+        1. …
+        2. …
+        3. …
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际行为
+    validations:
+      required: true
+
+  - type: textarea
+    id: error_message
+    attributes:
+      label: 错误提示
+      description: 请移除用户名、私人路径、实验名称和其他敏感信息。
+
+  - type: textarea
+    id: log_excerpt
+    attributes:
+      label: 必要日志片段
+      description: 只粘贴最小、已脱敏的相关片段；不要上传完整日志。
+
+  - type: dropdown
+    id: nonsensitive_reproduction
+    attributes:
+      label: 是否可用非敏感数据复现？
+      options:
+        - 是
+        - 否
+        - 尚未确认
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy_confirmation
+    attributes:
+      label: 隐私确认
+      options:
+        - label: 我已确认本 Issue 不包含未公开实验数据、隐私数据、大型原始数据、私人路径、token、密码或密钥。
+          required: true

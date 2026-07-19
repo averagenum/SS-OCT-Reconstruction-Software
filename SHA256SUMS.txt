@@ -1,0 +1,2 @@
+# SHA-256 checksums for official release assets
+# This file will be updated when the release ZIP is generated.

@@ -1,0 +1,37 @@
+# Binary release assets belong in GitHub Releases, not normal Git history.
+*.zip
+*.exe
+*.dll
+
+# Reconstruction data, images, and logs.
+*.npy
+*.tif
+*.tiff
+*.log
+
+# Private source/build material must never enter this public repository.
+*.py
+*.pyc
+*.pyo
+*.spec
+src/
+tests/
+packaging/
+tools/
+legacy/
+research_scripts/
+.venv/
+build/
+dist/
+__pycache__/
+.pytest_cache/
+
+# Local secrets and credentials.
+.env
+.env.*
+*.pem
+*.key
+
+# Operating-system files.
+.DS_Store
+Thumbs.db
