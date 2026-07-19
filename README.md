@@ -22,7 +22,11 @@ SS-OCT Reconstruction Software 面向特定的 SS-OCT / SS-FF-OCT 数据处理�
 
 当前候选版本：**1.0.0-rc1**。
 
-当前版本的下载包将在 GitHub Releases 页面提供。本轮尚未发布软件包。
+发布资产：`OCTReconstructionSoftware-v1.0.0-rc1-win64.zip`
+
+SHA-256：`9bdee0a344e4c627503431477d1813052c98c29df3bee409fc62143442774c56`
+
+请从 GitHub Releases 页面下载完整 ZIP 和 `SHA256SUMS.txt`，并在解压前完成校验。
 
 ## 系统要求
 
@@ -35,7 +39,7 @@ SS-OCT Reconstruction Software 面向特定的 SS-OCT / SS-FF-OCT 数据处理�
 
 1. 打开本仓库的 GitHub Releases 页面。
 2. 下载对应版本的完整 win64 ZIP。
-3. 根据发布页提供的 `SHA256SUMS.txt` 校验 ZIP（发布后提供）。
+3. 根据同一 Release 提供的 `SHA256SUMS.txt` 校验 ZIP。
 4. 将 ZIP 完整解压到可写目录。
 5. 运行 `OCTReconstructionSoftware.exe`。
 6. 不要只复制或移动单独的 EXE；程序需要同目录中的运行组件。

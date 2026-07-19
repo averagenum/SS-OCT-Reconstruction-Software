@@ -1,2 +1,1 @@
-# SHA-256 checksums for official release assets
-# This file will be updated when the release ZIP is generated.
+9bdee0a344e4c627503431477d1813052c98c29df3bee409fc62143442774c56  OCTReconstructionSoftware-v1.0.0-rc1-win64.zip
